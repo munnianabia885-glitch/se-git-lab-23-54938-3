@@ -1,1 +1,1 @@
-- T-01: Added member login feature
+- T-02: Added member registration feature
