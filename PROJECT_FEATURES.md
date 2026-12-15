@@ -1,4 +1,3 @@
-Card: T-01
+Card: T-02
 
-Title:manage job postings
- 
+Title:  assign supervisors to students
